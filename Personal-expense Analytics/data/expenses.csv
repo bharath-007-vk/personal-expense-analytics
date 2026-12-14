@@ -1,0 +1,16 @@
+Date,Category,Description,Amount,Type
+2026-01-01,Food,Breakfast,100,Expense
+2026-01-02,Transport,Bus Ticket,50,Expense
+2026-01-03,Shopping,Clothes,1200,Expense
+2026-01-04,Salary,Monthly Salary,15000,Income
+2026-01-05,Food,Lunch,150,Expense
+2026-01-06,Education,Books,500,Expense
+2026-01-07,Entertainment,Movie,300,Expense
+2026-01-08,Transport,Train Ticket,200,Expense
+2026-01-09,Food,Dinner,180,Expense
+2026-01-10,Shopping,Shoes,900,Expense
+2026-02-01,Salary,Monthly Salary,15000,Income
+2026-02-02,Food,Groceries,800,Expense
+2026-02-03,Transport,Bus Ticket,100,Expense
+2026-02-04,Education,Course Fee,1000,Expense
+2026-02-05,Entertainment,Game,250,Expense
